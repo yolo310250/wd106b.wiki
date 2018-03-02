@@ -1,5 +1,5 @@
 # BASIC
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
